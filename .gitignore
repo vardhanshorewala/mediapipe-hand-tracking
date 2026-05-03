@@ -1,0 +1,19 @@
+# Videos
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# MediaPipe model
+*.task
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# macOS
+.DS_Store
